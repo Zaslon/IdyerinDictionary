@@ -70272,7 +70272,15 @@
         }
       ],
       "variations": [],
-      "relations": []
+      "relations": [
+        {
+          "title": "対義語",
+          "entry": {
+            "id": 5905,
+            "form": "sunmarif"
+          }
+        }
+      ]
     },
     {
       "entry": {
@@ -70327,6 +70335,44 @@
       "contents": [],
       "variations": [],
       "relations": []
+    },
+    {
+      "entry": {
+        "id": 5905,
+        "form": "sunmarif"
+      },
+      "translations": [
+        {
+          "title": "名詞",
+          "forms": [
+            "キャラクター",
+            "キャラ",
+            "登場人物",
+            "作中人物"
+          ]
+        }
+      ],
+      "tags": [],
+      "contents": [
+        {
+          "title": "語法",
+          "text": "フィクションに登場する、実際には存在しない人物のこと。人物そのもの、あるいは人物像自体を指す。"
+        },
+        {
+          "title": "語源",
+          "text": "sun+marif\r\n"
+        }
+      ],
+      "variations": [],
+      "relations": [
+        {
+          "title": "対義語",
+          "entry": {
+            "id": 3880,
+            "form": "sunesk"
+          }
+        }
+      ]
     },
     {
       "entry": {

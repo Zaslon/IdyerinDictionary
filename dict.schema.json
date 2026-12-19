@@ -117,6 +117,27 @@
 
     "legend": { "type": "string" },
 
+    "zasDict": {
+      "type": "object",
+      "properties": {
+        "partsOfSpeech": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "translationTags": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "meaning": { "type": "string" }
+            },
+            "required": ["name"]
+          }
+        }
+      }
+    },
+
     "version": {
       "type": "integer",
       "enum": [1, 2]

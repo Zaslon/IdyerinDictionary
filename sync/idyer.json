@@ -3633,6 +3633,39 @@
     },
     {
       "entry": {
+        "id": 2661,
+        "form": "enadivevin"
+      },
+      "tags": [],
+      "translations": [
+        {
+          "title": "記述詞",
+          "forms": [
+            "自己動力式の",
+            "内部動力の",
+            "内部動力化された"
+          ]
+        }
+      ],
+      "contents": [
+        {
+          "title": "語源",
+          "text": "enadi+fevin"
+        }
+      ],
+      "variations": [],
+      "relations": [
+        {
+          "title": "対義語",
+          "entry": {
+            "id": 470,
+            "form": "avevin"
+          }
+        }
+      ]
+    },
+    {
+      "entry": {
         "id": 1139,
         "form": "eni"
       },
@@ -25579,7 +25612,7 @@
           "title": "対義語",
           "entry": {
             "id": 2661,
-            "form": "mirvevin"
+            "form": "enadivevin"
           }
         }
       ]
@@ -121084,33 +121117,6 @@
       ],
       "variations": [],
       "relations": []
-    },
-    {
-      "entry": {
-        "id": 2661,
-        "form": "mirvevin"
-      },
-      "tags": [],
-      "translations": [
-        {
-          "title": "記述詞",
-          "forms": [
-            "内部動力の",
-            "内部動力化された"
-          ]
-        }
-      ],
-      "contents": [],
-      "variations": [],
-      "relations": [
-        {
-          "title": "対義語",
-          "entry": {
-            "id": 470,
-            "form": "avevin"
-          }
-        }
-      ]
     },
     {
       "entry": {

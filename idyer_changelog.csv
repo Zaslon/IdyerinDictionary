@@ -426,3 +426,10 @@ timestamp,type,form,details
 2026-12-20,CHANGE,far-,語源の書式を修正
 2026-12-20,CHANGE,dozakan,語源の綴りを修正
 2026-12-20,CHANGE,dizkan,語源の綴りを修正
+2026-12-21,ADD,samudire,
+2026-12-21,ADD,samudir,
+2026-12-21,ADD,gevdire,
+2026-12-21,DELETE,gevdire,
+2026-12-21,ADD,uazape,
+2026-12-21,ADD,uazap,
+2026-12-21,ADD,uazapin,
